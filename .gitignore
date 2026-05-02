@@ -1,0 +1,40 @@
+# Simulator outputs
+work/
+**/work/
+logs/
+**/logs/
+out/
+**/out/
+
+# Questa/ModelSim artifacts
+modelsim.ini
+transcript
+*.transcript
+*.wlf
+wlf*
+*.vstf
+*.ucdb
+*.vcd
+*.fsdb
+*.shm
+*.simvision
+
+# Logs and generated files
+*.log
+*.key
+*.bak
+*.d
+*.history
+*.stamp
+*log.txt
+
+# Coverage reports generated locally
+dv/build/cov/
+dv/build/cov_code/
+dv/build/cov_reports/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
